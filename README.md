@@ -26,7 +26,7 @@ Criar, e, dupla, uma página com um formulário de cadastro, com conferencia de 
 # Desafio 3: Apresentação Profissional
 Colocar em pratica tudo o que estudamos.
 
-#PROJETO EXTRA: Casa em Chamas
-##Objetivo: 
-###criar um mini jogo usando somente HTML. Nele, o jogador deve entrar em uma casa virtual e localizar um objeto específico. O jogo começa na frente da casa e é concluído quando o jogador entra em um cômodo predeterminado.
-###Acesse em: https://github.com/MonarkTT/sistema-gamers
+# PROJETO EXTRA: Casa em Chamas
+## Objetivo: 
+### criar um mini jogo usando somente HTML. Nele, o jogador deve entrar em uma casa virtual e localizar um objeto específico. O jogo começa na frente da casa e é concluído quando o jogador entra em um cômodo predeterminado.
+### Acesse em: https://github.com/MonarkTT/sistema-gamers
