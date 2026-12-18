@@ -1,7 +1,7 @@
 const portfolioLinks = {
   github: "https://github.com/MonarkTT/Repositorio",
-  linkedin: "",
-  certificates: "",
+  linkedin: "https://www.linkedin.com/in/matheus-da-silva-lima-1716472b2",
+  certificates: "https://drive.google.com/drive/folders/1l7isSysZAObGgrMUk-JxSphs5A5ZgXV7?usp=sharing",
   projects: ["https://github.com/MonarkTT/sistema-gamers.git"]
 };
 
